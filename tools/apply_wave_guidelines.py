@@ -16,6 +16,8 @@ from pathlib import Path
 
 from wave_guidelines import MARKER, render_guidelines
 
+import utils.transport
+import utils.session
 PLACEHOLDER = "`Closes #` followed by this issue's number"
 
 
